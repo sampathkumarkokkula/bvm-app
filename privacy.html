@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · BVM</title>
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#2f5d62">
+  <link rel="icon" href="icon-512.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="icon-512.png" alt="">BVM</a>
+      <nav><a href="./">Home</a><a href="./#install">Download</a></nav>
+    </div>
+  </header>
+  <main class="doc">
+<h1>BVM Privacy Policy</h1>
+<p>Last updated: 30 November 2026.</p>
+<h2>Summary</h2>
+<p>BVM is a 1-to-1 messenger for text and photos. Messages are end-to-end encrypted on your phone before they leave it. Your chat history is stored only on your phone and on the phone of the person you talk to, never on our servers. We cannot read your messages.</p>
+<h2>Who is responsible</h2>
+<p>BVM, <a href="mailto:bvm.apps.official@gmail.com">bvm.apps.official@gmail.com</a></p>
+<h2>What we store on our servers, and why</h2>
+<table><thead><tr><th>Data</th><th>Purpose</th><th>How it is stored</th><th>How long</th></tr></thead><tbody>
+<tr><td data-label="Data">E-mail address</td><td data-label="Purpose">Sign-in with one-time codes</td><td data-label="How it is stored">Our sign-in service, not visible to other users</td><td data-label="How long">Until you delete your account; deleted after 24 hours if you request a code but never finish registering</td></tr>
+<tr><td data-label="Data">Phone number</td><td data-label="Purpose">Collected at registration; verification is planned for a later version</td><td data-label="How it is stored">Encrypted (AES-256) in a database area that is not reachable through the API. Never shown to other users; only the operator can decrypt it, and only to handle abuse reports or legal requests</td><td data-label="How long">Until you delete your account</td></tr>
+<tr><td data-label="Data">Username</td><td data-label="Purpose">Lets other people find you; this is the only thing others can search for</td><td data-label="How it is stored">Public directory</td><td data-label="How long">Until you delete your account</td></tr>
+<tr><td data-label="Data">Public encryption keys</td><td data-label="Purpose">Let other phones start an encrypted chat with you</td><td data-label="How it is stored">Public directory</td><td data-label="How long">Until you delete your account or reinstall</td></tr>
+<tr><td data-label="Data">Encrypted message envelopes</td><td data-label="Purpose">Delivery to the recipient&#39;s phone</td><td data-label="How it is stored">Ciphertext only; deleted as soon as the recipient&#39;s phone has received it, at the latest after 30 days (earlier for messages with an auto-delete timer, receipts after 3 days, and everything waiting for a phone that has not connected for 30 days)</td><td data-label="How long">Minutes to at most 30 days</td></tr>
+<tr><td data-label="Data">Last fetch time</td><td data-label="Purpose">Deleting undelivered envelopes for phones that stopped connecting</td><td data-label="How it is stored">One time stamp per account, updated at most hourly</td><td data-label="How long">Until you delete your account</td></tr>
+<tr><td data-label="Data">Encrypted photo parts</td><td data-label="Purpose">Delivery of photos</td><td data-label="How it is stored">Ciphertext only, like messages; photos are stripped of location and camera data on your phone before encryption</td><td data-label="How long">Until delivered, at most 7 days</td></tr>
+<tr><td data-label="Data">Encrypted profile picture</td><td data-label="Purpose">Showing your picture to people you chat with</td><td data-label="How it is stored">Ciphertext only, sent to each of your chats like a message; we cannot see it and do not keep it</td><td data-label="How long">Until delivered</td></tr>
+<tr><td data-label="Data">Username change time</td><td data-label="Purpose">Limiting changes to one per 24 hours</td><td data-label="How it is stored">Directory</td><td data-label="How long">Until you delete your account</td></tr>
+<tr><td data-label="Data">Your block list</td><td data-label="Purpose">Not delivering messages from people you blocked</td><td data-label="How it is stored">Who blocked whom; not visible to other users and the blocked person is not told</td><td data-label="How long">Until you unblock or delete your account</td></tr>
+<tr><td data-label="Data">Spam reports</td><td data-label="Purpose">Suspending accounts that several people report</td><td data-label="How it is stored">Who reported whom and when; contains no messages</td><td data-label="How long">Until either account is deleted</td></tr>
+<tr><td data-label="Data">Banned e-mail addresses</td><td data-label="Purpose">Keeping suspended spammers and throw-away addresses out</td><td data-label="How it is stored">Only a SHA-256 hash of the address, plus a list of banned domains</td><td data-label="How long">Indefinitely</td></tr>
+<tr><td data-label="Data">Inbox token</td><td data-label="Purpose">Letting your phone ask &quot;are messages waiting?&quot; for notifications while the app is closed</td><td data-label="How it is stored">Only a hash of a random token; the check (about every 15 minutes) reveals to our provider&#39;s logs that your phone is online</td><td data-label="How long">Until you move to another phone or delete your account</td></tr>
+<tr><td data-label="Data">Encrypted account backup</td><td data-label="Purpose">Keeping your app passwords, name, profile picture and contact list when you sign in on a new phone</td><td data-label="How it is stored">Encrypted on your phone with a key derived from your app password; we cannot read it. Contains no messages</td><td data-label="How long">Until you delete your account (replaced on every change)</td></tr>
+<tr><td data-label="Data">Push address (an installation ID issued by the push service)</td><td data-label="Purpose">Waking the recipient&#39;s phone with a &quot;you have a message&quot; signal that contains no content</td><td data-label="How it is stored">Not visible to other users</td><td data-label="How long">Until you delete your account</td></tr>
+</tbody></table>
+<p>Our infrastructure providers process technical data such as IP addresses and request times in their logs to operate the service: a cloud hosting provider (database, sign-in and message relay) and the Android push notification service (the content-free wake-up signal). They act on our behalf, only for running BVM, and may be located outside your country. Write to us for their names.</p>
+<h2>What we do not collect</h2>
+<ul>
+<li>The content of your messages (we only ever handle ciphertext).</li>
+<li>Your chat history.</li>
+<li>Your contacts or address book.</li>
+<li>Your location.</li>
+<li>Online status or &quot;last seen&quot;.</li>
+<li>Analytics, advertising identifiers or tracking.</li>
+<li>Your app passwords. Both the main and the optional secondary password are checked on your phone only and are never sent to us (the account backup is locked with them on your phone before upload).</li>
+<li>Your display name in readable form. It is sent end-to-end encrypted to the people you chat with, and stored only inside the encrypted backup.</li>
+</ul>
+<h2>Data on your phone</h2>
+<p>Chats, keys and settings are kept in an encrypted database (SQLCipher) whose key is protected by the Android Keystore. App data is excluded from cloud backups and device transfers. Screenshots and screen recording are blocked.</p>
+<h2>Auto-delete and remote deletion</h2>
+<p>If you turn on the auto-delete timer in a chat, new messages are deleted from both phones when the timer runs out. Some features (auto-delete, wipe commands) also delete messages on the other person&#39;s phone; this depends on the other phone running an unmodified BVM app.</p>
+<h2>Your rights</h2>
+<p>You can delete your account at any time in Settings &gt; Delete my account. This removes your directory entry, keys, push address, inbox token, encrypted phone number, e-mail address, block list, spam reports and undelivered messages from our servers, and erases all BVM data on your phone. If your account was suspended for spam, the hash of its e-mail address stays on the ban list. Copies that the people you chatted with keep on their own phones are not affected.</p>
+<p>You can also request deletion without the app at <a href="mailto:bvm.apps.official@gmail.com">bvm.apps.official@gmail.com</a>. Depending on where you live you may have further rights (access, correction, objection, complaint to a data protection authority). Contact us at <a href="mailto:bvm.apps.official@gmail.com">bvm.apps.official@gmail.com</a>.</p>
+<h2>Donations</h2>
+<p>Settings &gt; Support BVM can open a donation page in your browser. That page is run by a payment provider, under its own privacy policy; BVM does not receive your payment details and does not record in the app whether you donated. Donating unlocks nothing and changes nothing about how your data is handled.</p>
+<h2>Children</h2>
+<p>BVM is not intended for children. You must be at least 13 years old to use it, or older if the law of your country sets a higher minimum age for using online services without a parent&#39;s consent (for example 16 in some countries of the European Union). We do not knowingly collect data from children under that age. If you believe a child has created an account, write to <a href="mailto:bvm.apps.official@gmail.com">bvm.apps.official@gmail.com</a> and we will delete it.</p>
+<h2>Changes</h2>
+<p>We will announce material changes in the app before they take effect.</p>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 BVM</span>
+      <span><a href="./">Home</a> · <a href="mailto:bvm.apps.official@gmail.com">bvm.apps.official@gmail.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>
